@@ -15,11 +15,11 @@ User Transaction:
 Read: Login user can view all their transactions
 Asset/Stock Detail:
 
-## Asset/Stock Detail
+## Stock Detail
 Read: All user can view stock detail
 Assest/Stock Search: CRUD
 
-## Asset/Stock Search
+## Stock Search
 All user can search stock via stock symbol
 Tbd
 Bonus Feature: Tbd
