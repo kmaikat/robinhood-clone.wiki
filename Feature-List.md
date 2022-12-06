@@ -16,6 +16,9 @@
 ## Stock Search
 - All user can search stock via stock symbol
 
+## Graph
+- User can view stock data
+
 ## Bonus Feature: Transaction
 - Login user can view all their transactions
 - Login user can make a transaction
