@@ -38,7 +38,7 @@
     * I can log out of my account and be redirected to a login page.
      
 
-## Dashboard/ Portfolio 
+## User Portfolio (Buy& Sell Stock)
 
 ### Create Portfolio
 
