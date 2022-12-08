@@ -13,6 +13,8 @@
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
     * So that I can try again without needing to refill forms I entered valid data into.
 
+![login-signup (1)-03](https://user-images.githubusercontent.com/44792993/206361158-c25690ab-0cdd-4077-a2e4-b2c0502a0a3a.png)
+
 ### Log in
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
@@ -23,6 +25,8 @@
   * When I enter invalid data on the log-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
+
+![login-signup (1)-01](https://user-images.githubusercontent.com/44792993/206361189-0b6f18fa-9962-40d3-8f48-110b2f687bac.png)
 
 ### Demo User
 
