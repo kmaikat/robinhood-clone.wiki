@@ -60,7 +60,54 @@
 
 ### Updating Portfolio
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
+* As a logged in user, I want to be able to update my Portfolio by selling or buying new Stock from Stock Detail Page. 
 
 ### Deleting Portfolio
+* As a logged in user, I want to be able to delete my Portfolio by selling all stocks in my Portfolio. 
 
+## Watchlist 
+
+### Create Watchlist
+
+* As a logged in user, I want to be able to create new watchlist(s)
+  * When I'm on the `/` page:
+    * I can create new list(s)
+  * When I'm on the `/stocks/{stock_symbol}` page:
+    * I can add stock to my watch list 
+
+### Update Watchlist
+  * When I'm on the `/` page or I'm on the `/list/{list_id}`:
+    * I can edit watch's list name
+  * When I'm on the `/stocks/{stock_symbol}` page:
+    * I can add stock to my watch list 
+  * When I'm on the `/list/{list_id}`:
+    * I can remove the stock out of the list 
+
+### Delete Watchlist
+  * When I'm on the `/` page or I'm on the `/list/{list_id}`:
+    * I can delete watchlist
+
+## StockDetail 
+### View StockDetail 
+  * When I'm on the `/stock/{stock_symbol}`:
+    * I can view all the information of stock: 
+      * Stock Graph 
+      * Brief info: Company, headquarter, employees
+      * Key Statistic: Market Cap, avg volume... 
+      * News
+ 
+### Update StockDetail 
+  * When I'm (logged in)on the `/stock/{stock_symbol}`:
+    * I can remove the stock news that I do not like by clicking dislike button??
+    * I can like the news. 
+
+## Stock Search 
+  * 
+
+## Transaction
+
+
+
+
+
+  
