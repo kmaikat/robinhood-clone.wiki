@@ -102,7 +102,9 @@
     * I can like the news. 
 
 ## Stock Search 
-  * 
+  * As a user that is signed in:
+    * I can search a symbol to look at stock data
+
 
 ## Transaction
 
