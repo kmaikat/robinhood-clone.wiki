@@ -67,6 +67,12 @@
 
 ## Watchlist 
 
+### View Watchlist
+* As a logged in user, I want to be able to see my lists:
+  * When I am on my dashboard, I can see all of my lists
+  * I can expand my list to see all the stocks I want to track
+
+
 ### Create Watchlist
 
 * As a logged in user, I want to be able to create new watchlist(s)
