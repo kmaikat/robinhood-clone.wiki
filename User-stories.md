@@ -102,11 +102,20 @@
     * I can like the news. 
 
 ## Stock Search 
-  * As a user that is signed in:
-    * I can search a symbol to look at stock data
+  * As a signed in User:
+    * I can search a symbol I want to find out more information about
+    * Clicking on the symbol in the search bar will bring me to the stock dashboard where I can see the graph and make a transaction
 
 
 ## Transaction
+  * As a signed in user BUYING: 
+   * I can buy how many shares my money allows me 
+   * I can see my buying power
+   * I can buy shares
+  * As a signed in user SELLING: 
+   * I can see how many shares I own 
+   * I can sell my shares
+ 
 
 
 
