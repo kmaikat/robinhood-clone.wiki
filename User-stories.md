@@ -37,6 +37,9 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a login page.
      
+![landing-page-01](https://user-images.githubusercontent.com/44792993/206354193-7965a905-364c-49fe-80e2-af094360836d.jpg)
+![landing-page-02](https://user-images.githubusercontent.com/44792993/206354222-ac093cb3-5ce8-40f1-8d1f-0c2d89840b6b.jpg)
+![landing-page-03](https://user-images.githubusercontent.com/44792993/206354279-95b8d3c0-674c-4211-b1a0-a27fe4546601.jpg)
 
 ## User Portfolio (Buy& Sell Stock)
 
