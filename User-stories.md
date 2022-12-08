@@ -109,12 +109,12 @@
 
 ## Transaction
   * As a signed in user BUYING: 
-   * I can buy how many shares my money allows me 
-   * I can see my buying power
-   * I can buy shares
+    * I can buy how many shares my money allows me 
+    * I can see my buying power
+    * I can buy shares
   * As a signed in user SELLING: 
-   * I can see how many shares I own 
-   * I can sell my shares
+    * I can see how many shares I own 
+    * I can sell my shares
  
 
 
