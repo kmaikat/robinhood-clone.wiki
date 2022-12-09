@@ -256,6 +256,48 @@ user's information.
       }
     }
     ```
+
+### ADD STOCK TO WATCH LIST
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/watchlists/<watchlist_id>
+   * Body:
+
+    ```json
+   {
+ "id": "2",
+ "name": "My Fav Stocks"
+ "user_id": "1",
+ "WatchlistStocks": {
+   "watchlist_id": "2",
+   "stock_symbol": "AAPL",
+}
+    ```
+
+  
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    
+    ```
+
+* Error response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+   
+    }
+    ```
  
 ### VIEW WATCHLIST
 
