@@ -93,6 +93,9 @@
   * When I'm on the `/` page or I'm on the `/list/{list_id}`:
     * I can delete watchlist
 
+![signed-in-dashboard-01](https://user-images.githubusercontent.com/44792993/206634912-1104fa82-2448-4dce-95ef-fde66010df05.jpg)
+![signed-in-dashboard-02](https://user-images.githubusercontent.com/44792993/206634944-28f88cdc-73b8-4533-abb8-7972421f5386.jpg)
+
 ## StockDetail 
 ### View StockDetail 
   * When I'm on the `/stock/{stock_symbol}`:
