@@ -65,6 +65,8 @@
 ### Deleting Portfolio
 * As a logged in user, I want to be able to delete my Portfolio by selling all stocks in my Portfolio. 
 
+![profile-page-01](https://user-images.githubusercontent.com/44792993/206644264-a68771e3-9030-4f3c-8204-d45048436040.jpg)
+
 ## Watchlist 
 
 ### View Watchlist
