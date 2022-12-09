@@ -197,3 +197,165 @@ user's information.
       }
     }
     ```
+## USER PORTFOLIO 
+### GET User Portfolio information 
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: 
+  * Body: 
+
+* Successful Response
+  * Status Code: 200 
+  * Body
+
+## WATCHLIST 
+### CREATE WATCHLIST
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/watchlists
+   * Body:
+
+    ```json
+    {
+      "name": "My Fav Stocks", 
+      "user_id": 1
+    }
+    ```
+
+  
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "name": "My Fav Stocks",
+      "user_id": 1
+    }
+    ```
+
+* Error response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation error",
+      "statusCode": 400,
+      "errors": {
+        "name": "List's name is required",
+      }
+    }
+    ```
+ 
+### VIEW WATCHLIST
+
+* Require Authentication: true
+* Request
+  * Method: Get
+  * URL: /api/watchlists/<watchlist_id>
+   * Body: None
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "name": "My Fav Stocks",
+      "user_id": 1, 
+      "price": 142.66
+      "Stocks": [
+      {
+        "id": 1,
+        "watchlist_id": 1,
+        "stock_symbol": "AAPL",
+      }, 
+      {
+       "id": 2, 
+       "watchlist_id": 2,
+       "stock_symbol": "GOOGL",
+       "price": 93.59
+      } 
+     ]
+    }
+    ```
+* Error response: Not Found
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "List not found ",
+      "statusCode": 404,
+    }
+    ```
+
+### UPDATE WATCHLIST 
+
+#### Update Watchlist
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * URL: /api/watchlists/<watchlist_id>
+   * Body:
+
+    ```json
+    {
+      "name": "Tech Stock", 
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "name": "Tech Stock",
+      "user_id": 1
+    }
+    ```
+
+* Error response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation error",
+      "statusCode": 400,
+      "errors": {
+        "name": "List's name is required",
+      }
+    }
+* Error response: List not found
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "List not found",
+      "statusCode": 404,
+    }
