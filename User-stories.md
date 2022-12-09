@@ -115,6 +115,7 @@
     * I can search a symbol I want to find out more information about
     * Clicking on the symbol in the search bar will bring me to the stock dashboard where I can see the graph and make a transaction
 
+![stock-detail-01](https://user-images.githubusercontent.com/44792993/206642500-85b27c85-5c06-4acd-b00c-c619c5be1122.jpg)
 
 ## Transaction
   * As a signed in user BUYING: 
