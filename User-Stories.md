@@ -84,15 +84,15 @@
     * I can add stock to my watch list 
 
 ### Update Watchlist
-  * When I'm on the `/` page or I'm on the `/list/{list_id}`:
+  * When I'm on the `/` page :
     * I can edit watch's list name
   * When I'm on the `/stocks/{stock_symbol}` page:
     * I can add stock to my watch list 
-  * When I'm on the `/list/{list_id}`:
+  * When I'm on the `/`:
     * I can remove the stock out of the list 
 
 ### Delete Watchlist
-  * When I'm on the `/` page or I'm on the `/list/{list_id}`:
+  * When I'm on the `/` page:
     * I can delete watchlist
 
 ![signed-in-dashboard-01](https://user-images.githubusercontent.com/44792993/206634912-1104fa82-2448-4dce-95ef-fde66010df05.jpg)
@@ -109,8 +109,8 @@
  
 ### Update StockDetail 
   * When I'm (logged in)on the `/stock/{stock_symbol}`:
-    * I can remove the stock news that I do not like by clicking dislike button??
-    * I can like the news. 
+    * I can add Stocks to my list.
+    * I can buy / sell stocks
 
 ## Stock Search 
   * As a signed in User:
@@ -128,6 +128,10 @@
     * I can see how many shares I own 
     * I can sell my shares
  
+### News 
+  * As a signed in user: 
+    * I can bookmark the news I liked in '/' page.
+    * I can remove it in my profile page.
 
 
 
