@@ -29,6 +29,6 @@
 - Logged in user can make a transaction.
 - Logged in user can add stock to a list under watchlists.
 
-##News 
+## News 
 - Logged in user can bookmark news.
 - Logged in user can remove bookmarks.
